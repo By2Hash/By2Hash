@@ -2,6 +2,11 @@
   <h1>Hola, soy Bautista Pereiro 👋</h1>
   <h3>Junior Software Developer | Backend, Sistemas & AI Workflows</h3>
   <p>Estudiante de Análisis de Sistemas en Córdoba, Argentina 🇦🇷. Apasionado por construir software sólido, automatizar flujos con agentes de IA y trabajar en entornos Linux.</p>
+  <p>
+    <a href="https://by2hash.github.io/Portfolio/">
+      <img src="https://img.shields.io/badge/🌐_Ver_mi_Portfolio_Web-0A66C2?style=for-the-badge" alt="Portfolio Web" />
+    </a>
+  </p>
 </div>
 
 ---
@@ -43,12 +48,17 @@
 ---
 
 ### 📌 Proyectos Destacados
-- **🔍 LUPA:** Herramienta CLI escrita en **Rust** para búsqueda rápida e insensible a mayúsculas de directorios en disco local.
-- **🏢 CheSystem:** Sistema integral de gestión diseñado y documentado con arquitectura UML e implementación estructurada.
-- **🐳 Multi-Container Stack:** Arquitectura de microservicios sobre **Podman** en WSL2 integrando **Nginx** (reverse proxy), API REST en **Node.js/Express** y persistencia en **PostgreSQL**.
+
+| Proyecto | Descripción | Tecnologías |
+| :--- | :--- | :--- |
+| **[🔍 LUPA](https://github.com/By2Hash/lupa)** | Herramienta CLI para búsqueda rápida e insensible a mayúsculas de directorios en disco local. | `Rust` `CLI` |
+| **[🏢 CheSystem](https://github.com/By2Hash)** | Sistema integral de gestión diseñado con arquitectura UML, modelado de datos e implementación estructurada. | `C#` `.NET` `SQL Server` `UML` |
+| **[🐳 Multi-Container Stack](https://github.com/By2Hash)** | Arquitectura de microservicios sobre WSL2 integrando reverse proxy, API REST y persistencia en contenedores. | `Podman` `Nginx` `Node.js` `PostgreSQL` |
+
+> 💡 *Explora más proyectos y demostraciones interactivas en mi **[Portfolio Web](https://by2hash.github.io/Portfolio/)**.*
 
 ---
 
-### 📫 Contacto
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](baupereiro9301@gmail.com)
-[![Portfolio]](https://by2hash.github.io/Portfolio/)
+### 📫 Contacto & Portfolio
+[![Portfolio](https://img.shields.io/badge/Portfolio-by2hash.github.io-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://by2hash.github.io/Portfolio/)
+[![Gmail](https://img.shields.io/badge/Gmail-baupereiro9301@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baupereiro9301@gmail.com)
