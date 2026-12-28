@@ -49,15 +49,6 @@
 
 ---
 
-### 📊 Estadísticas en GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=By2Hash&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=By2Hash&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-
----
-
 ### 📫 Contacto
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](baupereiro9301@gmail.com)
 [![Portfolio]](https://by2hash.github.io/Portfolio/)
