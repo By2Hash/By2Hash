@@ -1,16 +1,63 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hola, soy Bautista Pereiro 👋</h1>
+  <h3>Junior Software Developer | Backend, Sistemas & AI Workflows</h3>
+  <p>Estudiante de Análisis de Sistemas en Córdoba, Argentina 🇦🇷. Apasionado por construir software sólido, automatizar flujos con agentes de IA y trabajar en entornos Linux.</p>
+</div>
 
-<!--
-**By2Hash/By2Hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 Sobre mí
+- 💻 **Rol:** Junior Developer enfocado en desarrollo Backend, arquitectura de sistemas y herramientas CLI.
+- 🎓 **Formación:** Analista de Sistemas (Colegio Universitario IES).
+- 🦀 **Aprendizaje actual:** Profundizando en fundamentos de **Rust** (sin depender de generación de código por IA) y orquestación de contenedores.
+- 🤖 **Flujo de trabajo:** Desarrollo diario en **Linux (WSL2)**, utilizando **Podman** para entornos aislados y creando *skills* personalizadas para agentes de código como **OpenCode**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack Tecnológico
+
+**Lenguajes**
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Frameworks & Backend**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**Bases de Datos**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+**DevOps, Entornos & Agentes de IA**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![OpenCode](https://img.shields.io/badge/AI_Agents_&_Skills-OpenCode-181717?style=for-the-badge&logo=openai&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+---
+
+### 📌 Proyectos Destacados
+- **🔍 LUPA:** Herramienta CLI escrita en **Rust** para búsqueda rápida e insensible a mayúsculas de directorios en disco local.
+- **🏢 CheSystem:** Sistema integral de gestión diseñado y documentado con arquitectura UML e implementación estructurada.
+- **🐳 Multi-Container Stack:** Arquitectura de microservicios sobre **Podman** en WSL2 integrando **Nginx** (reverse proxy), API REST en **Node.js/Express** y persistencia en **PostgreSQL**.
+
+---
+
+### 📊 Estadísticas en GitHub
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=By2Hash&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=By2Hash&layout=compact&langs_count=6&theme=tokyonight"/>
+</div>
+
+---
+
+### 📫 Contacto
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](baupereiro9301@gmail.com)
+[![Portfolio]](https://by2hash.github.io/Portfolio/)
