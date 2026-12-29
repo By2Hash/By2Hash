@@ -14,7 +14,6 @@
 ### 🚀 Sobre mí
 - 💻 **Rol:** Junior Developer enfocado en desarrollo Backend, arquitectura de sistemas y herramientas CLI.
 - 🎓 **Formación:** Analista de Sistemas (Colegio Universitario IES).
-- 🦀 **Aprendizaje actual:** Profundizando en fundamentos de **Rust** (sin depender de generación de código por IA) y orquestación de contenedores.
 - 🤖 **Flujo de trabajo:** Desarrollo diario en **Linux (WSL2)**, utilizando **Podman** para entornos aislados y creando *skills* personalizadas para agentes de código como **OpenCode**.
 
 ---
